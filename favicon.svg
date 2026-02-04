@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wall Street Appraisals mark">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a365d"/>
+      <stop offset="1" stop-color="#274d80"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M16 30.5 32 16l16 14.5v16c0 1.1-.9 2-2 2H18c-1.1 0-2-.9-2-2v-16Z" fill="#f7fafc" stroke="#f7fafc" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M24 48V33h16v15" fill="#dce7f5"/>
+  <path d="M26 48V36h12v12" fill="#1a365d"/>
+  <path d="m22 35 10-9 10 9" fill="none" stroke="#1a365d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m24.5 43.5 5.5 5 10.5-11" fill="none" stroke="#e53e3e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
